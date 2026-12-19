@@ -1,0 +1,1 @@
+This is a repository containing the 1/A/11 STB unit's auxiliary mod. 1/A/11 STB is a military simulation community for ArmA 3, simulating a Halo Orbital Drop Shock Trooper (ODST) unit during the insurrection and Human-Covenant war. The unit primarily relies on the Operation: TREBUCHET and The Cole Protocol mods, among others.
