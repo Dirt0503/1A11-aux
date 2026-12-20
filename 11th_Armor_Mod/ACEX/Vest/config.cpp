@@ -26,17 +26,35 @@ class XtdGearModels
 	class CfgWeapons
 	{
 		// ---- 1stSquad ----
-		class FTCPA_V_M43D_1stSquad
+		class FTCPA_V_M43D
 		{
 			label="M43/D CBBAS (1stSquad)";
 			author="Fox";
 			options[]=
 			{
+				"arms",
 				"belt",
 				"collar",
-				"shoulders",
 				"legs",
-				"arms"
+				"shoulders",
+				"squad"
+			};
+			class arms
+			{
+				label="Arms";
+				values[]=
+				{
+					"None",
+					"Gauntlets"
+				};
+				class None
+				{
+					label="None";
+				};
+				class Gauntlets
+				{
+					label="Gauntlets";
+				};
 			};
 			class belt
 			{
@@ -77,38 +95,6 @@ class XtdGearModels
 					label="Armored";
 				};
 			};
-			class shoulders
-			{
-				label="Shoulders";
-				values[]=
-				{
-					"None",
-					"Pads",
-					"ODST",
-					"BREACHER",
-					"SHARPSHOOTER"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Pads
-				{
-					label="Pads";
-				};
-				class ODST
-				{
-					label="ODST";
-				};
-				class Breacher
-				{
-					label="BREACHER";
-				};
-				class Sharpshooter
-				{
-					label="SHARPSHOOTER";
-				};
-			};
 			class legs
 			{
 				label="Legs";
@@ -129,76 +115,6 @@ class XtdGearModels
 				class Shin
 				{
 					label="Shin";
-				};
-			};
-			class arms
-			{
-				label="Arms";
-				values[]=
-				{
-					"None",
-					"Gauntlets"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Gauntlets
-				{
-					label="Gauntlets";
-				};
-			};
-		};
-		// ---- 2ndSquad ----
-		class FTCPA_V_M43D_2ndSquad
-		{
-			label="M43/D CBBAS (2ndSquad)";
-			author="Fox";
-			options[]=
-			{
-				"belt",
-				"collar",
-				"shoulders",
-				"legs",
-				"arms"
-			};
-			class belt
-			{
-				label="Belt";
-				values[]=
-				{
-					"None",
-					"Belt"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Belt
-				{
-					label="Belt";
-				};
-			};
-			class collar
-			{
-				label="Collar";
-				values[]=
-				{
-					"None",
-					"Flak",
-					"Armored"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Flak
-				{
-					label="Flak";
-				};
-				class Armored
-				{
-					label="Armored";
 				};
 			};
 			class shoulders
@@ -233,419 +149,19 @@ class XtdGearModels
 					label="SHARPSHOOTER";
 				};
 			};
-			class legs
+			class squad
 			{
-				label="Legs";
-				values[]=
+				label = "Squad";
+				values[] =
 				{
-					"None",
-					"Thigh",
-					"Shin"
+					"1st",
+					"2nd",
+					"3rd",
+					"HQ",
+					"Medical"
 				};
-				class None
-				{
-					label="None";
-				};
-				class Thigh
-				{
-					label="Thigh";
-				};
-				class Shin
-				{
-					label="Shin";
-				};
-			};
-			class arms
-			{
-				label="Arms";
-				values[]=
-				{
-					"None",
-					"Gauntlets"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Gauntlets
-				{
-					label="Gauntlets";
-				};
-			};
+			};						
 		};
-		// ---- 3rdSquad ----
-		class FTCPA_V_M43D_3rdSquad
-		{
-			label="M43/D CBBAS (3rdSquad)";
-			author="Fox";
-			options[]=
-			{
-				"belt",
-				"collar",
-				"shoulders",
-				"legs",
-				"arms"
-			};
-			class belt
-			{
-				label="Belt";
-				values[]=
-				{
-					"None",
-					"Belt"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Belt
-				{
-					label="Belt";
-				};
-			};
-			class collar
-			{
-				label="Collar";
-				values[]=
-				{
-					"None",
-					"Flak",
-					"Armored"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Flak
-				{
-					label="Flak";
-				};
-				class Armored
-				{
-					label="Armored";
-				};
-			};
-			class shoulders
-			{
-				label="Shoulders";
-				values[]=
-				{
-					"None",
-					"Pads",
-					"ODST",
-					"BREACHER",
-					"SHARPSHOOTER"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Pads
-				{
-					label="Pads";
-				};
-				class ODST
-				{
-					label="ODST";
-				};
-				class Breacher
-				{
-					label="BREACHER";
-				};
-				class Sharpshooter
-				{
-					label="SHARPSHOOTER";
-				};
-			};
-			class legs
-			{
-				label="Legs";
-				values[]=
-				{
-					"None",
-					"Thigh",
-					"Shin"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Thigh
-				{
-					label="Thigh";
-				};
-				class Shin
-				{
-					label="Shin";
-				};
-			};
-			class arms
-			{
-				label="Arms";
-				values[]=
-				{
-					"None",
-					"Gauntlets"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Gauntlets
-				{
-					label="Gauntlets";
-				};
-			};
-		};
-		// ---- HQ ----
-		class FTCPA_V_M43D_HQ
-		{
-			label="M43/D CBBAS (HQ)";
-			author="Fox";
-			options[]=
-			{
-				"belt",
-				"collar",
-				"shoulders",
-				"legs",
-				"arms"
-			};
-			class belt
-			{
-				label="Belt";
-				values[]=
-				{
-					"None",
-					"Belt"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Belt
-				{
-					label="Belt";
-				};
-			};
-			class collar
-			{
-				label="Collar";
-				values[]=
-				{
-					"None",
-					"Flak",
-					"Armored"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Flak
-				{
-					label="Flak";
-				};
-				class Armored
-				{
-					label="Armored";
-				};
-			};
-			class shoulders
-			{
-				label="Shoulders";
-				values[]=
-				{
-					"None",
-					"Pads",
-					"ODST",
-					"BREACHER",
-					"SHARPSHOOTER"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Pads
-				{
-					label="Pads";
-				};
-				class ODST
-				{
-					label="ODST";
-				};
-				class Breacher
-				{
-					label="BREACHER";
-				};
-				class Sharpshooter
-				{
-					label="SHARPSHOOTER";
-				};
-			};
-			class legs
-			{
-				label="Legs";
-				values[]=
-				{
-					"None",
-					"Thigh",
-					"Shin"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Thigh
-				{
-					label="Thigh";
-				};
-				class Shin
-				{
-					label="Shin";
-				};
-			};
-			class arms
-			{
-				label="Arms";
-				values[]=
-				{
-					"None",
-					"Gauntlets"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Gauntlets
-				{
-					label="Gauntlets";
-				};
-			};
-		};
-		// ---- Medic ----
-		class FTCPA_V_M43D_Medic
-		{
-			label="M43/D CBBAS (Medic)";
-			author="Fox";
-			options[]=
-			{
-				"belt",
-				"collar",
-				"shoulders",
-				"legs",
-				"arms"
-			};
-			class belt
-			{
-				label="Belt";
-				values[]=
-				{
-					"None",
-					"Belt"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Belt
-				{
-					label="Belt";
-				};
-			};
-			class collar
-			{
-				label="Collar";
-				values[]=
-				{
-					"None",
-					"Flak",
-					"Armored"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Flak
-				{
-					label="Flak";
-				};
-				class Armored
-				{
-					label="Armored";
-				};
-			};
-			class shoulders
-			{
-				label="Shoulders";
-				values[]=
-				{
-					"None",
-					"Pads",
-					"ODST",
-					"BREACHER",
-					"SHARPSHOOTER"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Pads
-				{
-					label="Pads";
-				};
-				class ODST
-				{
-					label="ODST";
-				};
-				class Breacher
-				{
-					label="BREACHER";
-				};
-				class Sharpshooter
-				{
-					label="SHARPSHOOTER";
-				};
-			};
-			class legs
-			{
-				label="Legs";
-				values[]=
-				{
-					"None",
-					"Thigh",
-					"Shin"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Thigh
-				{
-					label="Thigh";
-				};
-				class Shin
-				{
-					label="Shin";
-				};
-			};
-			class arms
-			{
-				label="Arms";
-				values[]=
-				{
-					"None",
-					"Gauntlets"
-				};
-				class None
-				{
-					label="None";
-				};
-				class Gauntlets
-				{
-					label="Gauntlets";
-				};
-			};
-		};
-	};
 };
 class XtdGearInfos
 {
@@ -656,12 +172,14 @@ class XtdGearInfos
 		class FTCPA_V_M43D_Light_1stSquad
 		{
 			model="FTCPA_V_M43D_1stSquad";
-			camo="Black";
-			belt="None";
-			collar="None";
-			shoulders="None";
-			legs="None";
+			
 			arms="None";
+			belt="None";
+			camo="Black";
+			collar="None";
+			legs="None";
+			shoulders="None";
+			squad="1st";
 		};
 		class FTCPA_V_M43D_Light_1_1stSquad: FTCPA_V_M43D_Light_1stSquad
 		{
@@ -910,12 +428,13 @@ class XtdGearInfos
 		class FTCPA_V_M43D_Light_2ndSquad
 		{
 			model="FTCPA_V_M43D_2ndSquad";
-			camo="Black";
-			belt="None";
-			collar="None";
-			shoulders="None";
-			legs="None";
 			arms="None";
+			belt="None";
+			camo="Black";
+			collar="None";
+			legs="None";
+			shoulders="None";
+			squad="2nd";
 		};
 		class FTCPA_V_M43D_Light_1_2ndSquad: FTCPA_V_M43D_Light_2ndSquad
 		{
@@ -1164,12 +683,13 @@ class XtdGearInfos
 		class FTCPA_V_M43D_Light_3rdSquad
 		{
 			model="FTCPA_V_M43D_3rdSquad";
-			camo="Black";
-			belt="None";
-			collar="None";
-			shoulders="None";
-			legs="None";
 			arms="None";
+			belt="None";
+			camo="Black";
+			collar="None";
+			legs="None";
+			shoulders="None";
+			squad="3rd";
 		};
 		class FTCPA_V_M43D_Light_1_3rdSquad: FTCPA_V_M43D_Light_3rdSquad
 		{
@@ -1418,12 +938,13 @@ class XtdGearInfos
 		class FTCPA_V_M43D_Light_HQ
 		{
 			model="FTCPA_V_M43D_HQ";
-			camo="Black";
-			belt="None";
-			collar="None";
-			shoulders="None";
-			legs="None";
 			arms="None";
+			belt="None";
+			camo="Black";
+			collar="None";
+			legs="None";
+			shoulders="None";
+			squad="HQ";
 		};
 		class FTCPA_V_M43D_Light_1_HQ: FTCPA_V_M43D_Light_HQ
 		{
@@ -1672,12 +1193,13 @@ class XtdGearInfos
 		class FTCPA_V_M43D_Light_Medic
 		{
 			model="FTCPA_V_M43D_Medic";
-			camo="Black";
-			belt="None";
-			collar="None";
-			shoulders="None";
-			legs="None";
 			arms="None";
+			belt="None";
+			camo="Black";
+			collar="None";
+			legs="None";
+			shoulders="None";
+			squad="Medical";
 		};
 		class FTCPA_V_M43D_Light_1_Medic: FTCPA_V_M43D_Light_Medic
 		{
