@@ -1,0 +1,6 @@
+//<'11thMusic.pbo' properties via Mikero's dos tools, dll version 10.21>
+prefix=11thMusic;
+hemtt=1.21.0;
+version=1.0.0;
+//PboType=Arma Addon;
+//</properties>

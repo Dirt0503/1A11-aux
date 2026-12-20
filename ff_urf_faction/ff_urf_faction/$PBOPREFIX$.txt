@@ -1,0 +1,4 @@
+//<'ff_urf_faction.pbo' properties via Mikero's dos tools, dll version 10.21>
+prefix=ff_urf_faction;
+//PboType=Arma Addon;
+//</properties>
