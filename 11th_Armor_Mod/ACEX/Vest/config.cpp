@@ -25,8 +25,7 @@ class XtdGearModels
 {
 	class CfgWeapons
 	{
-		// ---- 1stSquad ----
-		class FTCPA_V_M43D
+		class FTCPA_V_M43D_1stSquad
 		{
 			label="M43/D CBBAS (1stSquad)";
 			author="Fox";
@@ -162,6 +161,7 @@ class XtdGearModels
 				};
 			};						
 		};
+	};
 };
 class XtdGearInfos
 {
@@ -427,7 +427,7 @@ class XtdGearInfos
 		// Light + ODST (FTCPA_ prefix)
 		class FTCPA_V_M43D_Light_2ndSquad
 		{
-			model="FTCPA_V_M43D_2ndSquad";
+			model="FTCPA_V_M43D_1stSquad";
 			arms="None";
 			belt="None";
 			camo="Black";
@@ -682,7 +682,7 @@ class XtdGearInfos
 		// Light + ODST (FTCPA_ prefix)
 		class FTCPA_V_M43D_Light_3rdSquad
 		{
-			model="FTCPA_V_M43D_3rdSquad";
+			model="FTCPA_V_M43D_1stSquad";
 			arms="None";
 			belt="None";
 			camo="Black";
@@ -937,7 +937,7 @@ class XtdGearInfos
 		// Light + ODST (FTCPA_ prefix)
 		class FTCPA_V_M43D_Light_HQ
 		{
-			model="FTCPA_V_M43D_HQ";
+			model="FTCPA_V_M43D_1stSquad";
 			arms="None";
 			belt="None";
 			camo="Black";
@@ -1192,7 +1192,7 @@ class XtdGearInfos
 		// Light + ODST (FTCPA_ prefix)
 		class FTCPA_V_M43D_Light_Medic
 		{
-			model="FTCPA_V_M43D_Medic";
+			model="FTCPA_V_M43D_1stSquad";
 			arms="None";
 			belt="None";
 			camo="Black";
